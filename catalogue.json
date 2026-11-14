@@ -1,0 +1,9 @@
+{
+  "title": "OOBB 90-degree plates",
+  "summary": "Parametric OOBB right-angle plates for perpendicular mounting.",
+  "parts": "Choose the required width, height and depth. Application-specific mounting hardware is not included.",
+  "assembly": "Prepare the print-adjusted mesh in your slicer and check the perpendicular mounting faces against your assembly.",
+  "modes": [
+    "3dpr"
+  ]
+}
