@@ -15,6 +15,8 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 
 **Full OOMP ID:** `oobb_part_plate_90_degree_1_width_13_height_14_mm_depth`
 
+Editable P1S printer files · [working.3mf](../../../../../../../output/oobb_part_plate_90_degree_1_width_13_height_14_mm_depth_main/working.3mf) · [Plate descriptions](../../../../../../../output/oobb_part_plate_90_degree_1_width_13_height_14_mm_depth_main/plates.yaml)
+
 [Part folder](../../../../../../../parts/oobb_part_plate_90_degree_1_width_13_height_14_mm_depth/) · [OOBB navigation](../../../../../../)
 
 | Field | Value |
