@@ -22,8 +22,9 @@ ROOT = Path(__file__).resolve().parent
 START = '<!-- oobb-presentation:start -->'
 END = '<!-- oobb-presentation:end -->'
 NOTICE = 'AI-generated images and instructions. Errors possible.'
-ORIGIN = ('This is an entirely AI-generated coding project. The generated outputs are included and usually work, '
-          'but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.')
+ORIGIN = ('This is an entirely AI-generated coding project. The source code is largely unreadable by humans, '
+          'but usable generated files are included. It is published so others can use their own AI tools '
+          'to understand, modify and regenerate the design.')
 
 def config(root=ROOT):
     return json.loads((root / 'catalogue.json').read_text(encoding='utf-8'))

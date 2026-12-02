@@ -7,7 +7,7 @@ AI-generated images and instructions. Errors possible.
 
 Parametric OOBB right-angle plates for perpendicular mounting.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 ![CAD preview](../../../../../../../parts/oobb_part_plate_90_degree_1_width_8_height_14_mm_depth/3dpr_presentation.png)
 
