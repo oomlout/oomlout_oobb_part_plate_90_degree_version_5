@@ -40,6 +40,8 @@ def main(**kwargs):
     )
     if kwargs["slice_profiles"]:
         slice_print_projects(indexes)
+    from catalogue import navigation
+    navigation(ROOT)
 
 
 if __name__ == "__main__":

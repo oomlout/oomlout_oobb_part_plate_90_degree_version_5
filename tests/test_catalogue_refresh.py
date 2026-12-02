@@ -18,12 +18,13 @@ class CatalogueTests(unittest.TestCase):
         for name,width in [('sample_2',2),('sample_10',10)]:
             part=self.root/'parts'/name;part.mkdir(parents=True)
             (part/'working.yaml').write_text(yaml.safe_dump(dict(id=name,taxonomy_1='oobb',taxonomy_2='part',taxonomy_3=f'{width}_width',oobb_details=dict(width=width))))
+            (part/'3dpr.stl').write_bytes(b'printable fixture')
     def tearDown(self):self.temporary.cleanup()
     def test_navigation_is_text_and_links_to_folders(self):
         catalogue.navigation(self.root)
         nav=self.root/'navigation_oobb'
         self.assertEqual(len(list(nav.rglob('oomp_id.txt'))),2)
-        self.assertEqual({p.name for p in nav.rglob('*') if p.is_file()},{'README.md','oomp_id.txt'})
+        self.assertEqual({p.name for p in nav.rglob('*') if p.is_file()},{'README.md','oomp_id.txt','3dpr.stl'})
         discovery=(nav/'oobb/part/README.md').read_text()
         self.assertLess(discovery.index('2_width'),discovery.index('10_width'))
         self.assertIn('parts/sample_2/',discovery)
@@ -59,6 +60,8 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(rows['sample_2']['oobb_details']['width'],99)
         self.assertEqual(rows['sample_10']['oobb_details']['width'],10)
     def test_missing_printable_geometry_is_an_error(self):
+        for source, part in catalogue.records(self.root):
+            (source/'3dpr.stl').unlink()
         with self.assertRaisesRegex(ValueError,'Missing production mesh'):catalogue.sources(self.root)
     def test_purchased_hardware_needs_no_invented_mesh(self):
         for source,part in catalogue.records(self.root):

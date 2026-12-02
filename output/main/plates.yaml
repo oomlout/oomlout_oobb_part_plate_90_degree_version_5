@@ -179,29 +179,7 @@ files:
     printed_pieces: 1
     notes: Print one copy in the supplied production orientation.
 makerworld:
-  category: null
-  license: null
   design_type: Original
-  design_credits: null
-  original_model_url: null
-  assembly: null
-  hardware: null
-  category_browser_url: https://makerworld.com/en/3d-models
-  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
-  field_inputs:
-    category: single_category_choice
-    license: license_permission_choices
-    design_type: upload_type_choice
-    design_credits: description_text
-    original_model_url: source_link_for_remix
-    printer: 3mf_profile
-    nozzle_diameter_mm: 3mf_profile
-    material: 3mf_profile
-    print_settings: 3mf_profile
-    profile_name: text
-    profile_description: text
-    assembly: description_text
-    hardware: description_text
   model_name: OOBB 90-degree plates
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
@@ -210,9 +188,6 @@ makerworld:
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
     colour: '#000000'
-  material: PLA
-  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-  filament_colour: '#000000'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -222,6 +197,7 @@ makerworld:
     infill_pattern: tri-hexagon
     supports_enabled: true
     support_type: tree(auto)
+  material: PLA
   print_profiles:
   - file: working.3mf
     name: OOBB 90-degree plates · 1–9
@@ -233,9 +209,9 @@ makerworld:
       infill.
 format: oobb-print-projects-v1
 scope: catalogue
-description: Parametric OOBB right-angle plates for perpendicular mounting.
 template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Parametric OOBB right-angle plates for perpendicular mounting.
 slice_validation:
 - file: working.3mf
   sha256: e8596ea8c3bb5a887b4291c37ff4f0686a03233a2239b2dcb4319e0dca6a9b09
@@ -246,21 +222,21 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1764611
+    gcode_bytes: 1764625
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1856999
+    gcode_bytes: 1856994
     warnings: ''
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2132406
+    gcode_bytes: 2132390
     warnings: ''
   - plate: 4
     objects: 1
@@ -274,21 +250,21 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2401182
+    gcode_bytes: 2401180
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2436555
+    gcode_bytes: 2436554
     warnings: ''
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 638453
+    gcode_bytes: 638452
     warnings: ''
   - plate: 8
     objects: 1
@@ -313,7 +289,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1098400
+    gcode_bytes: 1098251
     warnings: ''
   - plate: 2
     objects: 1
@@ -327,12 +303,12 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1516677
+    gcode_bytes: 1516678
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1585892
+    gcode_bytes: 1585876
     warnings: ''

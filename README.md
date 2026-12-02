@@ -17,8 +17,6 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 
 This catalogue contains **13 records**. [Browse OOBB navigation](navigation_oobb/oobb/part/plate_90_degree/1_width/).
 
-Editable P1S printer files · [working.3mf](output/main/working.3mf) · [working_2.3mf](output/main/working_2.3mf) · [Plate descriptions](output/main/plates.yaml)
-
 Each part has one canonical folder, its full OOMP ID and complete metadata. Navigation links open folders; use GitHub’s file pane to browse the available files.
 
 [Build and maintenance guide](CATALOGUE_BUILD.md)
@@ -27,7 +25,7 @@ Each part has one canonical folder, its full OOMP ID and complete metadata. Navi
 
 Choose the required width, height and depth. Application-specific mounting hardware is not included.
 
-## Assembly
+## 3D Print
 
-Prepare the print-adjusted mesh in your slicer and check the perpendicular mounting faces against your assembly.
+[Print summary](output/main/README.md) · [Combined print files](output/main/)
 <!-- oobb-presentation:end -->

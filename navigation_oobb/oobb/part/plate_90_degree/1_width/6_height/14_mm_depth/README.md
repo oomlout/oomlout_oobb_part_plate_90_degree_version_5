@@ -15,8 +15,6 @@ This is an entirely AI-generated coding project. The generated outputs are inclu
 
 **Full OOMP ID:** `oobb_part_plate_90_degree_1_width_6_height_14_mm_depth`
 
-Editable P1S printer files · [working.3mf](../../../../../../../output/oobb_part_plate_90_degree_1_width_6_height_14_mm_depth_main/working.3mf) · [Plate descriptions](../../../../../../../output/oobb_part_plate_90_degree_1_width_6_height_14_mm_depth_main/plates.yaml)
-
 [Part folder](../../../../../../../parts/oobb_part_plate_90_degree_1_width_6_height_14_mm_depth/) · [OOBB navigation](../../../../../../)
 
 | Field | Value |
@@ -286,7 +284,15 @@ width: 1
 
 Choose the required width, height and depth. Application-specific mounting hardware is not included.
 
-## Assembly
+### Print plates
 
-Prepare the print-adjusted mesh in your slicer and check the perpendicular mounting faces against your assembly.
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../parts/oobb_part_plate_90_degree_1_width_6_height_14_mm_depth/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Plate 90 Degree 1 Width 6 Height 14 Mm Depth | 1 | Print one copy in the supplied production orientation. |
+
+[Plate details (YAML)](../../../../../../../parts/oobb_part_plate_90_degree_1_width_6_height_14_mm_depth/plates.yaml)
 <!-- oobb-presentation:end -->

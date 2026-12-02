@@ -80,6 +80,9 @@ def generated(path, body):
     return block + ('\n' + old if old else '')
 
 def page(part, source, destination, cfg):
+    import sys
+    sys.path.insert(0, str(ROOT / 'components/print_profiles'))
+    from print_project_readmes import render_part_print_summary
     root = source.parent.parent
     detail = part.get('oobb_details') or {}
     purchased = not detail
@@ -90,7 +93,6 @@ def page(part, source, destination, cfg):
     if preview.exists():
         lines += [f'![CAD preview]({relative(preview, destination)})', '']
     lines += ['## Details', '', f"**Full OOMP ID:** `{part['id']}`", '',
-              *print_links(root / 'output' / (part['id'] + '_main'), destination),
               f'[Part folder]({relative(source, destination)}/) · [OOBB navigation]({relative(root / "navigation_oobb", destination)}/)', '',
               '| Field | Value |', '| --- | --- |']
     for key, value in detail.items():
@@ -102,7 +104,7 @@ def page(part, source, destination, cfg):
     fence = '`' * max(3, max((len(m[0])+1 for m in re.finditer(r'`+', metadata)), default=3))
     lines += ['', '<details>', '<summary>Full part details: all working.yaml fields</summary>', '', fence+'yaml', metadata, fence, '', '</details>', '',
               '## Parts', '', ('Purchased hardware; no printable mesh is generated for this record.' if purchased else cfg['parts']), '',
-              '## Assembly', '', ('Use the hardware specification above when sourcing this item.' if purchased else cfg['assembly']), '']
+              render_part_print_summary(source, destination.parent, root), '']
     if (root/'PROJECT_GUIDE.md').exists():
         lines += [f'[Project guide and existing assembly notes]({relative(root / "PROJECT_GUIDE.md", destination)})', '']
     return '\n'.join(lines)
@@ -159,10 +161,10 @@ def navigation(root=ROOT):
             hero=[f'[![Example CAD preview]({relative(source/"3dpr_presentation.png",dest)})]({relative(source,dest)}/)', '',f'[Example part]({relative(source,dest)}/)', ''];break
     lines=['# '+cfg['title'],'',NOTICE,'','## Summary','',cfg['summary'],'',ORIGIN,'',*hero,'## Details','',
            f'This catalogue contains **{len(leaves)} records**. [Browse OOBB navigation]({relative(discovery,dest)}/).','',
-           *print_links(root / 'output' / 'main', dest),
            'Each part has one canonical folder, its full OOMP ID and complete metadata. Navigation links open folders; use GitHub’s file pane to browse the available files.','',
            '[Build and maintenance guide](CATALOGUE_BUILD.md)','',
-           '## Parts','',cfg['parts'],'','## Assembly','',cfg['assembly'],'']
+           '## Parts','',cfg['parts'],'','## 3D Print','',
+           '[Print summary](output/main/README.md) · [Combined print files](output/main/)','']
     if (root/'PROJECT_GUIDE.md').exists():lines+=['[Project guide and existing assembly notes](PROJECT_GUIDE.md)','']
     pages[dest]=generated(dest,'\n'.join(lines))
     # Compute and validate every page before replacing anything.

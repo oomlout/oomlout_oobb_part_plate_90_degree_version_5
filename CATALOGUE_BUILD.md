@@ -32,7 +32,14 @@ with older navigation callers and generates only text.
 
 ## Documentation contract
 
-Root READMEs contain Summary, Details, Parts and Assembly, one example and a link
+The combined editable Bambu Studio projects and print summary live in
+`output/main/`. Each printable part keeps `working.3mf` and `plates.yaml`
+beside its STL. Run `python working_3mf.py --slice` to rebuild and validate
+all 13 designs. Use `--filter <id-fragment>` for a per-part refresh.
+The production build also regenerates these projects and the README sections.
+These standalone plates do not require assembly books.
+
+Root READMEs contain Summary, Details, Parts and 3D Print, one example and a link
 to the first branching discovery category. They do not enumerate every part or
 file. Every part page includes the full OOMP ID, complete YAML details, a preview
 where printable geometry exists, and links to folders. Purchased hardware is labelled
