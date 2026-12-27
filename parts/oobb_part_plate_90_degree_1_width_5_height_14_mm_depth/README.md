@@ -2,6 +2,10 @@
 # OOBB 90-degree beam, 5 positions (74 mm)
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Allow room behind the beam for the mating part and check the path of each cross fixing.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

@@ -39,7 +39,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_90_degree_1_width_5_height_14_mm_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Inspect the top and side hole maps. A bolt through one face can obstruct a crossing bolt. Check both mounting faces and the printed horizontal holes with the intended fasteners.
+**Check the result** — Inspect the top and side hole maps. A bolt through one face can obstruct a crossing bolt. Allow room behind the beam for the mating part and check the path of each cross fixing. Check both mounting faces and the printed horizontal holes with the intended fasteners.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 1 indexed pieces](part_1/)
 <!-- workshop:end -->

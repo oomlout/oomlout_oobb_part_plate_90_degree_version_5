@@ -2,6 +2,8 @@
 # OOBB 90-degree beam, 13 positions (194 mm)
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

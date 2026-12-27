@@ -39,13 +39,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_90_degree_1_width_5_height_14_mm_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Inspect the top and side hole maps. A bolt through one face can obstruct a crossing bolt. Check both mounting faces and the printed horizontal holes with the intended fasteners.
+**Check the result** — Inspect the top and side hole maps. A bolt through one face can obstruct a crossing bolt. Allow room behind the beam for the mating part and check the path of each cross fixing. Check both mounting faces and the printed horizontal holes with the intended fasteners.
 
 [Layout SCAD](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/3dpr.scad) · [Layout STL](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/3dpr.stl) · [Printer project](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/working.3mf) · [Plate assignments](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/plates.yaml) · [First of 1 indexed pieces](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Each [configuration](config/part_details/) defines one printable beam. Width is one OOBB unit. Height counts M6 positions along the beam. Thickness and corner radius are in mm. See the [build guide](CATALOGUE_BUILD.md) for dependencies and checks.
