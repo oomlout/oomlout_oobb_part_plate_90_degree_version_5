@@ -25,12 +25,13 @@ def main(**kwargs):
             continue
         source = folder / filename
         mesh = trimesh.load_mesh(source)
-        if mesh.body_count != 1:
+        spec, = record["oobb_details"]["printed_pieces"]
+        if spec["plate"] != 1 or spec["quantity"] != 1 or mesh.body_count != 1 or not mesh.is_volume:
             raise ValueError(f"Define the physical piece inventory for {identity} in working_3mf.py")
         label = record.get("name_proper") or identity.replace("_", " ")
         plates.append(SummaryPlate(
             part_id=identity, name=label, pieces=[(label, mesh)],
-            source_stls=[source.relative_to(ROOT).as_posix()],
+            source_stls=[source.relative_to(ROOT).as_posix()], filaments=[spec["slot"]],
             notes="Print one copy in the supplied production orientation.",
         ))
     indexes = publish_print_projects(
@@ -40,12 +41,14 @@ def main(**kwargs):
     )
     if kwargs["slice_profiles"]:
         slice_print_projects(indexes)
-    from catalogue import navigation
-    navigation(ROOT)
+
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--filter", default="")
     parser.add_argument("--slice", action="store_true", dest="slice_profiles")
-    main(**vars(parser.parse_args()))
+    args = parser.parse_args()
+    main(**vars(args))
+    from catalogue import navigation
+    navigation(part_filter=args.filter)

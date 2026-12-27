@@ -1,0 +1,14 @@
+face,size,diameter_mm,from_end_mm
+Top,M6,6.5,7.0
+Top,M3,3.6,14.5
+Side,M6,6.5,22.0
+Side,M3,3.6,29.5
+Top,M6,6.5,37.0
+Top,M3,3.6,44.5
+Side,M6,6.5,52.0
+Side,M3,3.6,59.5
+Top,M6,6.5,67.0
+Top,M3,3.6,74.5
+Side,M6,6.5,82.0
+Side,M3,3.6,89.5
+Top,M6,6.5,97.0

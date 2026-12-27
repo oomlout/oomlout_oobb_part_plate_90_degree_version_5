@@ -1,14 +1,30 @@
 classification: oobb
 color: ''
+corner_radius: 2.0
 description_extra: ''
 description_main: 1_width_11_height_14_mm_depth
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published layout at 5dbdba6e
+  open_checks: Check both mounting faces and the printed horizontal holes with the
+    intended fasteners.
 height: 11
 manufacturer: ''
 name: plate_90_degree
 oobb_details:
+  corner_radius: 2.0
   depth: 14
   height: 11
   oobb_name: plate_90_degree
+  printed_pieces:
+  - index: 1
+    name: OOBB 90-degree beam, 11 positions (164 mm)
+    plate: 1
+    quantity: 1
+    role: beam
+    slot: 1
+    source: 3dpr
   thickness: 14
   width: 1
 part_name: plate_90_degree
@@ -31,4 +47,9 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 14
 type: part
+units:
+  corner_radius: mm
+  height: OOBB
+  thickness: mm
+  width: OOBB
 width: 1

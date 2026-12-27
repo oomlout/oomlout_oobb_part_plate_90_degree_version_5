@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="438" viewBox="0 0 1190 438" role="img" aria-labelledby="title description">
+<title id="title">194 mm beam, top and side hole centres</title>
+<desc id="description">Both faces are measured in millimetres from the paired end on the left. Teal circles are M6 holes. Orange circles are M3 holes.</desc>
+<rect width="1190" height="438" fill="#f8f7f2"/>
+<g font-family="Arial, sans-serif" font-size="17" fill="#193c40">
+<text x="24" y="34" font-weight="bold" font-size="21">OOBB  /  194 mm beam</text>
+<text x="1166" y="34" text-anchor="end">Hole centres in mm</text>
+<path d="M100 67V365" stroke="#00787c" stroke-dasharray="4 4" stroke-width="2"/>
+<text x="100" y="61" text-anchor="middle" fill="#00787c" font-weight="bold">0</text>
+<text x="84" y="142" text-anchor="end" font-weight="bold">Top</text>
+<rect x="100" y="98.4742" width="1040" height="75.0515" rx="10.7216" stroke="#193c40" stroke-width="2" fill="#e2eeeb"/>
+<path d="M100 136H1140" stroke="#86a6a5" stroke-dasharray="5 4"/>
+<path d="M137.5258 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="137.5258" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="137.5258" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">7</text>
+<path d="M177.7320 145.649V179.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="177.7320" cy="136" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="177.7320" y="197.526" text-anchor="middle" fill="#b85a16" font-weight="bold">14.5</text>
+<path d="M298.3505 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="298.3505" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="298.3505" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">37</text>
+<path d="M338.5567 145.649V179.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="338.5567" cy="136" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="338.5567" y="197.526" text-anchor="middle" fill="#b85a16" font-weight="bold">44.5</text>
+<path d="M459.1753 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="459.1753" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="459.1753" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">67</text>
+<path d="M499.3814 145.649V179.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="499.3814" cy="136" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="499.3814" y="197.526" text-anchor="middle" fill="#b85a16" font-weight="bold">74.5</text>
+<path d="M620.0000 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="620.0000" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="620.0000" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">97</text>
+<path d="M660.2062 145.649V179.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="660.2062" cy="136" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="660.2062" y="197.526" text-anchor="middle" fill="#b85a16" font-weight="bold">104.5</text>
+<path d="M780.8247 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="780.8247" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="780.8247" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">127</text>
+<path d="M821.0309 145.649V179.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="821.0309" cy="136" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="821.0309" y="197.526" text-anchor="middle" fill="#b85a16" font-weight="bold">134.5</text>
+<path d="M941.6495 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="941.6495" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="941.6495" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">157</text>
+<path d="M981.8557 145.649V179.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="981.8557" cy="136" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="981.8557" y="197.526" text-anchor="middle" fill="#b85a16" font-weight="bold">164.5</text>
+<path d="M1102.4742 118.577V92.4742" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="1102.4742" cy="136" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="1102.4742" y="87.4742" text-anchor="middle" fill="#00787c" font-weight="bold">187</text>
+<text x="84" y="302" text-anchor="end" font-weight="bold">Side</text>
+<rect x="100" y="258.474" width="1040" height="75.0515" rx="0" stroke="#193c40" stroke-width="2" fill="#e2eeeb"/>
+<path d="M100 296H1140" stroke="#86a6a5" stroke-dasharray="5 4"/>
+<path d="M217.9381 278.577V252.474" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="217.9381" cy="296" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="217.9381" y="247.474" text-anchor="middle" fill="#00787c" font-weight="bold">22</text>
+<path d="M258.1443 305.649V339.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="258.1443" cy="296" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="258.1443" y="357.526" text-anchor="middle" fill="#b85a16" font-weight="bold">29.5</text>
+<path d="M378.7629 278.577V252.474" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="378.7629" cy="296" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="378.7629" y="247.474" text-anchor="middle" fill="#00787c" font-weight="bold">52</text>
+<path d="M418.9691 305.649V339.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="418.9691" cy="296" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="418.9691" y="357.526" text-anchor="middle" fill="#b85a16" font-weight="bold">59.5</text>
+<path d="M539.5876 278.577V252.474" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="539.5876" cy="296" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="539.5876" y="247.474" text-anchor="middle" fill="#00787c" font-weight="bold">82</text>
+<path d="M579.7938 305.649V339.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="579.7938" cy="296" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="579.7938" y="357.526" text-anchor="middle" fill="#b85a16" font-weight="bold">89.5</text>
+<path d="M700.4124 278.577V252.474" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="700.4124" cy="296" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="700.4124" y="247.474" text-anchor="middle" fill="#00787c" font-weight="bold">112</text>
+<path d="M740.6186 305.649V339.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="740.6186" cy="296" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="740.6186" y="357.526" text-anchor="middle" fill="#b85a16" font-weight="bold">119.5</text>
+<path d="M861.2371 278.577V252.474" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="861.2371" cy="296" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="861.2371" y="247.474" text-anchor="middle" fill="#00787c" font-weight="bold">142</text>
+<path d="M901.4433 305.649V339.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="901.4433" cy="296" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="901.4433" y="357.526" text-anchor="middle" fill="#b85a16" font-weight="bold">149.5</text>
+<path d="M1022.0619 278.577V252.474" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="1022.0619" cy="296" r="17.4227" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="1022.0619" y="247.474" text-anchor="middle" fill="#00787c" font-weight="bold">172</text>
+<path d="M1062.2680 305.649V339.526" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="1062.2680" cy="296" r="9.6495" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="1062.2680" y="357.526" text-anchor="middle" fill="#b85a16" font-weight="bold">179.5</text>
+<path d="M24 390H1166" stroke="#cedbd8"/>
+<text x="24" y="419" fill="#00787c" font-weight="bold">M6 / 6.5 mm</text>
+<text x="174" y="419" fill="#b85a16" font-weight="bold">M3 / 3.6 mm</text>
+<text x="1166" y="419" text-anchor="end">14 mm square section</text>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_90_degree_1_width_11_height_14_mm_depth
+index: 1
+role: beam
+name: OOBB 90-degree beam, 11 positions (164 mm)
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1trwxl_1
+  bip: https://oom.lt/bip/conduct_orient_guitar_write_1
+  md5: https://oom.lt/md5/2ed391_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_90_degree_1_width_11_height_14_mm_depth_1
+stl_sha256: b9eb5a7ae96c6eea403213955835dc4e31b9d255eac5eb7dbc1782a2795984f6
+scad_sha256: 5dcad43d4e6f2a5d31a4634e31750bbfdf2ded1c8386b4e1f458b5eeb6780cda
+filament: 1
+quantity: 1
+png_sha256: c82434f4f006bf4ed6d608ea452213c14b1a65e9da5502cea2dda4fec7a3d24b

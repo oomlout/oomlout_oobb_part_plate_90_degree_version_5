@@ -1,63 +1,33 @@
-# Catalogue build and maintenance
+# OOBB 90-degree beam build guide
 
-The canonical catalogue is `parts/`; each `parts_source/<OOMP ID>/working.yaml`
-supplies its metadata and geometry parameters. The existing project geometry
-functions remain in `working_scad.py`. The refresh preserves the active catalogue,
-including local geometry changes, and never scans archived or legacy folders.
+Each entry in [config/part_details](config/part_details/) defines one straight beam. The two perpendicular through-hole patterns let plates mount at right angles. A beam is one print with no stock cutting or joining. Use the [length picker](README.md#choose-a-design) or [size chart](sizes.csv) to select a design.
 
-## Rebuild
+## Reading the dimensions
 
-Install `requirements-catalogue.txt` in the project's configured Python environment.
-The existing OOBB library must also be importable. OpenSCAD and Blender are required;
-use `OPENSCAD_EXE` and `BLENDER_EXE` when they are not on PATH. Native projects retain
-their `solidcraft/config.json` helper and Python configuration.
+The height field counts the M6 positions along the whole beam. A beam with N positions is 15N - 1 mm long. Width is one OOBB unit, giving a nominal 14 mm square cross-section with the 14 mm depth. The production plan view has 2 mm corner radii. CAD faceting can shorten the measured width by about 0.008 mm.
 
-Run `python catalogue.py build` (or the project's make-all entry). All active source
-records are merged synchronously, CAD is generated using the project's recipes,
-STLs are exported with checked subprocess results, previews are completed, and only
-then are READMEs/navigation generated and validated. A failed export or render
-fails the build. OpenSCAD STLs remain enabled where they are the production source.
-The timing-belt storage adapter uses its native recipe and avoids duplicate STL export.
+Identify the end where an M6 and its adjacent M3 pass through the same face. Orient that face upwards with the pair at the left. Measure from this same end for both faces. The top M6 and M3 rows start at 7 and 14.5 mm. The side rows start at 22 and 29.5 mm. Each row repeats every 30 mm until the last M6 position. There is no M3 beyond that position. The clearance diameters are 6.5 and 3.6 mm respectively.
 
-Use `--filter <OOMP-ID-substring>` for a focused build; unchanged parts stay in the
-catalogue. Use `--populate` explicitly to regenerate the source catalogue definitions.
-Use `--native` to additionally run an available native adapter. Legacy Roboclick/
-CorelDraw actions are opt-in with `--legacy-actions`; make-all does not launch desktop
-automation by default. Existing labels and specialised examples are preserved.
+Each part folder includes holes.svg and holes.csv. The drawing shows the top and side as separate views. Use the numbers for measurement. The diagram scales to fit the screen. Test actual fastener clearance, particularly through the horizontal holes.
 
-`python catalogue.py render` refreshes previews and docs. `python catalogue.py docs`
-refreshes documentation alone; `python catalogue.py verify` checks coverage, artifact
-hashes, PNGs and generated local links. `python working_navigation.py` is compatible
-with older navigation callers and generates only text.
+## Regenerate from the repository root
 
-## Documentation contract
+Use Python 3.12 with the OOBB, OOMP and Roboclick libraries importable. Install OpenSCAD, Blender and Bambu Studio. Set OPENSCAD_EXE, BLENDER_EXE and BAMBU_STUDIO_EXE if they are outside PATH.
 
-The combined editable Bambu Studio projects and print summary live in
-`output/main/`. Each printable part keeps `working.3mf` and `plates.yaml`
-beside its STL. Run `python working_3mf.py --slice` to rebuild and validate
-all 13 designs. Use `--filter <id-fragment>` for a per-part refresh.
-The production build also regenerates these projects and the README sections.
-These standalone plates do not require assembly books.
+~~~powershell
+python -m pip install -r requirements-catalogue.txt
+python action_make_all.py --filter oobb_part_plate_90_degree_1_width_15_height_14_mm_depth --slice
+python action_make_all.py --workers 3 --slice
+python catalogue.py verify
+python working_verify.py --require-slice --scad
+python -m unittest discover -s tests
+~~~
 
-Root READMEs contain Summary, Details, Parts and 3D Print, one example and a link
-to the first branching discovery category. They do not enumerate every part or
-file. Every part page includes the full OOMP ID, complete YAML details, a preview
-where printable geometry exists, and links to folders. Purchased hardware is labelled
-explicitly and gets no invented mesh. Existing project instructions are retained in
-`PROJECT_GUIDE.md` when present. Text outside generation markers is preserved.
+To add a length, copy a configuration and change the height, taxonomy and folder ID together. Update the coverage test when extending the family. working_populate checks the declarations and working_oomp_populate writes parts_source. working_oomp materialises the full ID and label. working_scad and OpenSCAD generate production geometry. The shared [OOBB studio style](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/RENDER_STYLE.md) supplies the angled and top views.
 
-Navigation categories contain README files; terminal records contain README.md and
-oomp_id.txt only. Final selection links go directly to the canonical part folder.
-The generator refuses to silently remove legacy copied assets: archive those first.
+Make-all builds the P1S projects, the indexed part_1 downloads, the README pairs, diagrams, CSV files and navigation. The individual working.3mf and plates.yaml are beside each STL. The [combined projects](output/main/) contain up to nine plates per file. A filtered build leaves the combined projects intact. Use a full build before release. Without --slice, reports are retained only for matching project hashes.
 
-## Rendering and validation
-
-The vendored Blender worker uses the OOBB satin-teal, warm-background studio style
-on actual STL geometry, with angled/top views and a measured envelope. It does not
-invent details, alter holes or smooth away geometry. Raw views and logs stay under
-ignored `build/`; final 1600×1000 sheets and a SHA256 manifest are published.
-Cache identity includes geometry, renderer, Blender version, label and sheet code.
-Both ASCII and binary STL are accepted. Purchased hardware records are not rendered.
+For existing meshes run `python working_3mf.py --slice` to rebuild printer files, or `python action_generate_readmes.py` to refresh documentation and navigation. The verifier compares the hole coordinates and SVG circles with the expected grid, measures both mouths of every bore in the STL, probes the clear passage, checks both print scopes and can recompile each standalone SCAD in isolation. These checks cover CAD geometry and slicing. Printed fit remains untested.
 
 ## Storage and Git history
 
@@ -75,18 +45,3 @@ independent full clone before expiring old local reflogs or collecting objects.
 Do not claim GitHub server storage is reclaimed simply because its branch changed.
 
 [Refresh record](MAINTENANCE.md)
-
-## Editable P1S printer files
-
-Install the printer-project dependencies with
-`python -m pip install -r components/print_profiles/requirements.txt`.
-After producing the STL files, run `python working_3mf.py --slice`, then run
-`python catalogue.py docs` and `python catalogue.py verify`.
-
-The repository collection is under `output/main/` and individual designs are
-under `output/<full-part-id>_main/`. Each directory has a `plates.yaml` with
-the source STL hashes, named plates and Bambu Studio results. Open the numbered
-3MF that contains the desired plate in Bambu Studio. The normal catalogue build
-regenerates the printer files after mesh export.
-
-[Shared OOBB workflow](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/AGENTS.md)

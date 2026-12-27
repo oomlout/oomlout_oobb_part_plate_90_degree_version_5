@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="438" viewBox="0 0 610 438" role="img" aria-labelledby="title description">
+<title id="title">44 mm beam, top and side hole centres</title>
+<desc id="description">Both faces are measured in millimetres from the paired end on the left. Teal circles are M6 holes. Orange circles are M3 holes.</desc>
+<rect width="610" height="438" fill="#f8f7f2"/>
+<g font-family="Arial, sans-serif" font-size="17" fill="#193c40">
+<text x="24" y="34" font-weight="bold" font-size="21">OOBB  /  44 mm beam</text>
+<text x="586" y="34" text-anchor="end">Hole centres in mm</text>
+<path d="M154 67V365" stroke="#00787c" stroke-dasharray="4 4" stroke-width="2"/>
+<text x="154" y="61" text-anchor="middle" fill="#00787c" font-weight="bold">0</text>
+<text x="138" y="142" text-anchor="end" font-weight="bold">Top</text>
+<rect x="154" y="80" width="352" height="112" rx="16" stroke="#193c40" stroke-width="2" fill="#e2eeeb"/>
+<path d="M154 136H506" stroke="#86a6a5" stroke-dasharray="5 4"/>
+<path d="M210.0000 110V74" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="210.0000" cy="136" r="26.0000" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="210.0000" y="69" text-anchor="middle" fill="#00787c" font-weight="bold">7</text>
+<path d="M270.0000 150.4V198" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M3" cx="270.0000" cy="136" r="14.4000" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="270.0000" y="216" text-anchor="middle" fill="#b85a16" font-weight="bold">14.5</text>
+<path d="M450.0000 110V74" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Top" data-size="M6" cx="450.0000" cy="136" r="26.0000" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="450.0000" y="69" text-anchor="middle" fill="#00787c" font-weight="bold">37</text>
+<text x="138" y="302" text-anchor="end" font-weight="bold">Side</text>
+<rect x="154" y="240" width="352" height="112" rx="0" stroke="#193c40" stroke-width="2" fill="#e2eeeb"/>
+<path d="M154 296H506" stroke="#86a6a5" stroke-dasharray="5 4"/>
+<path d="M330.0000 270V234" stroke="#00787c" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M6" cx="330.0000" cy="296" r="26.0000" fill="white" stroke="#00787c" stroke-width="2.5"/>
+<text x="330.0000" y="229" text-anchor="middle" fill="#00787c" font-weight="bold">22</text>
+<path d="M390.0000 310.4V358" stroke="#b85a16" stroke-width="1.5"/>
+<circle data-face="Side" data-size="M3" cx="390.0000" cy="296" r="14.4000" fill="white" stroke="#b85a16" stroke-width="2.5"/>
+<text x="390.0000" y="376" text-anchor="middle" fill="#b85a16" font-weight="bold">29.5</text>
+<path d="M24 390H586" stroke="#cedbd8"/>
+<text x="24" y="419" fill="#00787c" font-weight="bold">M6 / 6.5 mm</text>
+<text x="174" y="419" fill="#b85a16" font-weight="bold">M3 / 3.6 mm</text>
+<text x="586" y="419" text-anchor="end">14 mm square section</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: plate_90_degree
+taxonomy_4: 1_width
+taxonomy_5: 11_height
+taxonomy_6: 14_mm_depth
+width: 1
+height: 11
+thickness: 14
+corner_radius: 2.0
+units:
+  width: OOBB
+  height: OOBB
+  thickness: mm
+  corner_radius: mm
+printed_pieces:
+- index: 1
+  role: beam
+  quantity: 1
+  slot: 1
+  plate: 1
+  source: 3dpr
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published layout at 5dbdba6e
+  open_checks: Check both mounting faces and the printed horizontal holes with the
+    intended fasteners.

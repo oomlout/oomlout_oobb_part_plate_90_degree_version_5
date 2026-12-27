@@ -1,15 +1,15 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate 90 Degree 1 Width 12 Height 14 Mm Depth
+# OOBB 90-degree beam, 12 positions (179 mm)
 
-AI-generated images and instructions. Errors possible.
+AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB right-angle plates for perpendicular mounting.
+This straight beam is 179 mm long with a 14 mm square section. The top has 6 M6 and 6 M3 holes. The side has 6 M6 and 5 M3 holes. Each hole runs through the beam.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](3dpr_presentation.png)
+[![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -19,6 +19,7 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 | Field | Value |
 | --- | --- |
+| Corner Radius | 2.0 |
 | Depth | 14 |
 | Height | 12 |
 | Oobb Name | plate_90_degree |
@@ -43,6 +44,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: evokeseasoncapital
 bip_39_3_word_space: evoke season capital
 bip_39_3_word_underscore: evoke_season_capital
+bip_39_4_word_array:
+- evoke
+- season
+- capital
+- trend
+bip_39_4_word_no_space: evokeseasoncapitaltrend
+bip_39_4_word_space: evoke season capital trend
+bip_39_4_word_underscore: evoke_season_capital_trend
 bip_39_full_array:
 - evoke
 - season
@@ -62,9 +71,16 @@ bip_39_full_space: evoke season capital trend base stable twist iron inform leav
 bip_39_full_underscore: evoke_season_capital_trend_base_stable_twist_iron_inform_leave_rally_cruise
 classification: oobb
 color: ''
+corner_radius: 2.0
 description_extra: ''
 description_main: 1_width_12_height_14_mm_depth
 directory: parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published layout at 5dbdba6e
+  open_checks: Check both mounting faces and the printed horizontal holes with the
+    intended fasteners.
 height: 12
 id: oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
 id_no_class: part_plate_90_degree_1_width_12_height_14_mm_depth
@@ -72,8 +88,8 @@ id_no_size: 1_width_12_height_14_mm_depth
 id_no_type: plate_90_degree_1_width_12_height_14_mm_depth
 id_oobb: oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
 kwargs:
+  corner_radius: 2.0
   depth: 14
-  filter: ''
   generate_stl: false
   height: 12
   modes:
@@ -85,13 +101,21 @@ kwargs:
   oomp_mode: project
   oomp_run: false
   overwrite: true
+  printed_pieces:
+  - index: 1
+    name: OOBB 90-degree beam, 12 positions (179 mm)
+    plate: 1
+    quantity: 1
+    role: beam
+    slot: 1
+    source: 3dpr
   thickness: 14
   typ: fast
-  type: C:\gh\oomlout_oobb_part_plate_90_degree_version_5_plate_90_degree
+  type: oomlout_oobb_part_plate_90_degree_version_5_plate_90_degree
   width: 1
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_90_degree_version_5/tree/main/parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_90_degree_version_5/tree/main/parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_90_degree_version_5/tree/main/parts/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
 manufacturer: ''
 md5: 4e18448874012fa7bae3b2738fdec51a
 md5_10: 4e18448874
@@ -99,10 +123,11 @@ md5_10_upper: 4E18448874
 md5_5: 4e184
 md5_5_upper: 4E184
 md5_6: 4e1844
-md5_6_alpha: 31p38
-md5_6_alpha_upper: 31P38
+md5_6_alpha: 31p38i
+md5_6_alpha_legacy: 31p38
+md5_6_alpha_upper: 31P38I
 md5_6_upper: 4E1844
-name: plate_90_degree
+name: Oobb Part Plate 90 Degree 1 Width 12 Height 14 Mm Depth
 name_no_class: Part Plate 90 Degree 1 Width 12 Height 14 Mm Depth
 name_no_size: 1 Width 12 Height 14 Mm Depth
 name_no_type: Plate 90 Degree 1 Width 12 Height 14 Mm Depth
@@ -110,13 +135,23 @@ name_proper: Oobb Part Plate 90 Degree 1 Width 12 Height 14 Mm Depth
 name_space: oobb part plate 90 degree 1 width 12 height 14 mm depth
 name_upper: OOBB PART PLATE 90 DEGREE 1 WIDTH 12 HEIGHT 14 MM DEPTH
 oobb_details:
+  corner_radius: 2.0
   depth: 14
   height: 12
   oobb_name: plate_90_degree
+  printed_pieces:
+  - index: 1
+    name: OOBB 90-degree beam, 12 positions (179 mm)
+    plate: 1
+    quantity: 1
+    role: beam
+    slot: 1
+    source: 3dpr
   thickness: 14
   width: 1
 oobb_name: plate_90_degree
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -124,9 +159,16 @@ oomlout_ai_roboclick_1:
     dict_data:
       classification: oobb
       color: ''
+      corner_radius: 2.0
       description_extra: ''
       description_main: 1_width_12_height_14_mm_depth
       directory: parts\oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published layout at 5dbdba6e
+        open_checks: Check both mounting faces and the printed horizontal holes with
+          the intended fasteners.
       height: 12
       manufacturer: ''
       name: oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
@@ -134,9 +176,18 @@ oomlout_ai_roboclick_1:
       name_space: oobb part plate 90 degree 1 width 12 height 14 mm depth
       name_upper: OOBB PART PLATE 90 DEGREE 1 WIDTH 12 HEIGHT 14 MM DEPTH
       oobb_details:
+        corner_radius: 2.0
         depth: 14
         height: 12
         oobb_name: plate_90_degree
+        printed_pieces:
+        - index: 1
+          name: OOBB 90-degree beam, 12 positions (179 mm)
+          plate: 1
+          quantity: 1
+          role: beam
+          slot: 1
+          source: 3dpr
         thickness: 14
         width: 1
       part_name: plate_90_degree
@@ -159,6 +210,11 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 14
       type: part
+      units:
+        corner_radius: mm
+        height: OOBB
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 1
     dict_data_files: {}
@@ -171,7 +227,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_90_degree_1_width_12_height_14_mm_depth
 part_name: plate_90_degree
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_90_degree_version_5
+project_name: oomlout_oobb_part_plate_90_degree_version_5
 size: plate_90_degree
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -274,6 +330,11 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 14
 type: part
+units:
+  corner_radius: mm
+  height: OOBB
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 1
 ```
@@ -282,17 +343,40 @@ width: 1
 
 ## Parts
 
-Choose the required width, height and depth. Application-specific mounting hardware is not included.
+[<img src="part_1/3dpr.png" alt="OOBB 90-degree beam, 12 positions (179 mm)" width="180">](part_1/)
 
+[OOBB 90-degree beam, 12 positions (179 mm)](part_1/) / Plate 1 / Slot 1 / [Code 31p38i_1](https://oom.lt/a/31p38i_1)
+
+[Print STL](part_1/3dpr.stl) / [OpenSCAD](part_1/3dpr.scad) / [Editable dimensions](../../config/part_details/oobb_part_plate_90_degree_1_width_12_height_14_mm_depth/working.yaml) / [Build notes](README_AI.md) / [Label](label_oomp.svg)
+
+### Mounting holes
+
+Measure both faces from the same end. Start with the M6 and M3 pair at the top left. Every centre lies 7 mm from the long edges. All distances are nominal.
+
+[![Hole centres on both faces](holes.svg)](holes.svg)
+
+[Enlarge diagram](holes.svg) / [Hole coordinates (CSV)](holes.csv)
+
+| Holes | Centres from left end (mm) |
+| --- | --- |
+| Top M6 | 7, 37, 67, 97, 127, 157 |
+| Top M3 | 14.5, 44.5, 74.5, 104.5, 134.5, 164.5 |
+| Side M6 | 22, 52, 82, 112, 142, 172 |
+| Side M3 | 29.5, 59.5, 89.5, 119.5, 149.5 |
+
+<!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate 90 Degree 1 Width 12 Height 14 Mm Depth · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate 90 Degree 1 Width 12 Height 14 Mm Depth | 1 | Print one copy in the supplied production orientation. |
+Print one copy in the supplied production orientation.
 
 [Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->
+
+## Assembly
+
+Print one beam in the supplied orientation. Identify the end where the first M6 and M3 holes share one face. Put that pair on top at the left. The first side M6 hole is 22 mm from this end. The last M6 hole passes through the side. Align one plate on each face and check that the fasteners clear one another before tightening. Check horizontal holes for sag. Physical fit remains untested.
 <!-- oobb-presentation:end -->

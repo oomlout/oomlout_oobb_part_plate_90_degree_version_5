@@ -1,0 +1,16 @@
+parent: oobb_part_plate_90_degree_1_width_3_height_14_mm_depth
+index: 1
+role: beam
+name: OOBB 90-degree beam, 3 positions (44 mm)
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/26arir_1
+  bip: https://oom.lt/bip/dash_useful_satisfy_sense_1
+  md5: https://oom.lt/md5/37bdfe_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_90_degree_1_width_3_height_14_mm_depth_1
+stl_sha256: a7bec18d5bce8bf69b07f73de7fd679a0c1c7960f49e1bd740bb041642eafd2b
+scad_sha256: 3555b4d804076cfd07276c88eeca5400cffcd028a61613f7b710a67e512d5618
+filament: 1
+quantity: 1
+png_sha256: c11781e93fb430801dccee548793ff727bea24b30e279f6fd349e952a10ab3ea

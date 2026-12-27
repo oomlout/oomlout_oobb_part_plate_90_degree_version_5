@@ -19,3 +19,7 @@
 *.json whitespace=cr-at-eol
 *.yaml whitespace=cr-at-eol
 /examples/** whitespace=cr-at-eol
+
+*.3mf binary
+/sizes.csv text eol=lf
+/bip_39_wordlist.txt text eol=lf

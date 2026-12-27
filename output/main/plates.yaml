@@ -211,54 +211,61 @@ format: oobb-print-projects-v1
 scope: catalogue
 template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
-description: Parametric OOBB right-angle plates for perpendicular mounting.
+description: Join two plates at a right angle using one straight OOBB beam. The 14
+  mm square section has alternating holes through its top and side faces.
 slice_validation:
 - file: working.3mf
   sha256: e8596ea8c3bb5a887b4291c37ff4f0686a03233a2239b2dcb4319e0dca6a9b09
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1764625
+    gcode_bytes: 1764598
     warnings: ''
+    pause_after_mm: []
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1856994
+    gcode_bytes: 1857002
     warnings: ''
+    pause_after_mm: []
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2132390
+    gcode_bytes: 2132396
     warnings: ''
+    pause_after_mm: []
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2182671
+    gcode_bytes: 2182688
     warnings: ''
+    pause_after_mm: []
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2401180
+    gcode_bytes: 2401124
     warnings: ''
+    pause_after_mm: []
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2436554
+    gcode_bytes: 2436533
     warnings: ''
+    pause_after_mm: []
   - plate: 7
     objects: 1
     filament_changes: 0
@@ -266,6 +273,7 @@ slice_validation:
     - 1
     gcode_bytes: 638452
     warnings: ''
+    pause_after_mm: []
   - plate: 8
     objects: 1
     filament_changes: 0
@@ -273,6 +281,7 @@ slice_validation:
     - 1
     gcode_bytes: 857155
     warnings: ''
+    pause_after_mm: []
   - plate: 9
     objects: 1
     filament_changes: 0
@@ -280,17 +289,19 @@ slice_validation:
     - 1
     gcode_bytes: 961365
     warnings: ''
+    pause_after_mm: []
 - file: working_2.3mf
   sha256: c6905f430a39ec27a0fe9697ada3311605eb70352070c84bb5c74d0f214927a6
-  slicer: Bambu Studio 02.09.02.62
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1098251
+    gcode_bytes: 1098247
     warnings: ''
+    pause_after_mm: []
   - plate: 2
     objects: 1
     filament_changes: 0
@@ -298,17 +309,20 @@ slice_validation:
     - 1
     gcode_bytes: 1210176
     warnings: ''
+    pause_after_mm: []
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1516678
+    gcode_bytes: 1516670
     warnings: ''
+    pause_after_mm: []
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1585876
+    gcode_bytes: 1585877
     warnings: ''
+    pause_after_mm: []

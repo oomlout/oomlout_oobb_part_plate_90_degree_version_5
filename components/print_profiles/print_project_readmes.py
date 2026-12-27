@@ -46,6 +46,10 @@ def plate_tables(data, *, project, folder, root, catalogue=False):
                 if part.is_dir():
                     design = link(plate["name"], part, folder)
             rows.append((plate["plate"], design, plate["printed_pieces"], plate["notes"]))
+        if not catalogue and len(rows) == 1 and rows[0][2] == 1:
+            number, design, _, notes = rows[0]
+            sections.append(f"**{download}** · Plate {number} · {cell(design)} · 1 piece\n\n{cell(notes)}")
+            continue
         sections.extend([f"**{download}**", table(("Plate", "Design", "Pieces", "Print notes"), rows)])
     return "\n\n".join(sections)
 
@@ -100,7 +104,8 @@ def update_print_links(repo_root, indexes):
         if data["scope"] == "catalogue":
             readme = repo_root / "README.md"
             content = ("The combined 3MFs and plate summary are in "
-                       "[`output/main/`](output/main/). Each design has its own printer files in `parts/<id>/`.")
+                       "[`output/main/`](output/main/). See the [print plate guide](output/main/README.md) for plate names and settings. "
+                       "Each design has its own printer files in `parts/<id>/`.")
             within = "3D Print"
         else:
             readme = index.parent / "README.md"

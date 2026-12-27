@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_90_degree_1_width_4_height_14_mm_depth",
+    "index": 1,
+    "role": "beam",
+    "name": "OOBB 90-degree beam, 4 positions (59 mm)",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4ltymy_1",
+      "bip": "https://oom.lt/bip/invite_jazz_promote_hammer_1",
+      "md5": "https://oom.lt/md5/760eee_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_90_degree_1_width_4_height_14_mm_depth_1"
+    },
+    "stl_sha256": "dc43752a7092461be8ed12701e22e02879db70a8b97f4eab65a4c3d5206f6ee1",
+    "scad_sha256": "77620fecfc807c7a6d0f0c042aa2ac82b156f5c92843b47d58e561d58d930c5b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "2592a601bd59966bbc8a6a9ede432e52d98de080edaa1b648e9a840cec51663e"
+  }
+]

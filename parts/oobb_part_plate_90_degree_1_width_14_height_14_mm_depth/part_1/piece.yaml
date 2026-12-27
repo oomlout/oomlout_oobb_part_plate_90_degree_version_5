@@ -1,0 +1,16 @@
+parent: oobb_part_plate_90_degree_1_width_14_height_14_mm_depth
+index: 1
+role: beam
+name: OOBB 90-degree beam, 14 positions (209 mm)
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/12smvd_1
+  bip: https://oom.lt/bip/breeze_victory_sport_acoustic_1
+  md5: https://oom.lt/md5/1b9e77_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_90_degree_1_width_14_height_14_mm_depth_1
+stl_sha256: 33065c5723973c1d9031469176f2c39a5a8294252142a44583860174de999b99
+scad_sha256: f083d19137430a4c8483a2a61205ea87f7839d3fa04f486627e6ac10b278221c
+filament: 1
+quantity: 1
+png_sha256: f66d361731deb9c486aa50f7d7e743ae48d2b830abf35d9f29fb29f2c9ff609b

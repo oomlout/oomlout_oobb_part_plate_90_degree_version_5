@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_90_degree_1_width_5_height_14_mm_depth",
+    "index": 1,
+    "role": "beam",
+    "name": "OOBB 90-degree beam, 5 positions (74 mm)",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3xjiva_1",
+      "bip": "https://oom.lt/bip/gospel_camera_vibrant_napkin_1",
+      "md5": "https://oom.lt/md5/64c417_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth_1"
+    },
+    "stl_sha256": "ec05e9f2d2de2d929b4e49a84130ad2675b7b6a86a44909817b58f842e97934a",
+    "scad_sha256": "6dd3721e9e292ddf12760c39e1931dec6ace8108e8e223155c46b25ee8b58a2f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "9ae60c30eff1eca66725cbd180a47108b31591dc4cffef8e17043e324e1c1be8"
+  }
+]

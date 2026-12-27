@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_90_degree_1_width_7_height_14_mm_depth",
+    "index": 1,
+    "role": "beam",
+    "name": "OOBB 90-degree beam, 7 positions (104 mm)",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3fi94p_1",
+      "bip": "https://oom.lt/bip/fitness_harsh_corn_broccoli_1",
+      "md5": "https://oom.lt/md5/57ed28_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_90_degree_1_width_7_height_14_mm_depth_1"
+    },
+    "stl_sha256": "1cca5611b207ee63e2fd1a1aba78750dd328fcc34426703371ce042dcc14771f",
+    "scad_sha256": "0320931b60835b7a881742e622b2e1fc136c0fefea98755971cebe69b3bafd2a",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d21df798baff2646dbd55f86b72435b4e74a52b2032b94f1663fd70adab2f984"
+  }
+]

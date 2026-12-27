@@ -23,7 +23,10 @@ def create_generic(**kwargs):
         print(f"      directory {directory_source} does not exist, creating it")
         #create it
         os.makedirs(directory_source)
-    directories = os.listdir(directory_source)
+    selected = kwargs.get("filter", "")
+    from working_populate import definitions
+    from oomp_populate_helper import build_oomp_id
+    directories = [build_oomp_id(d) for d in definitions(filter=selected)]
     for directory  in directories:
         directory_full = f"{directory_source}/{directory}"
         filenames = os.listdir(f"{directory_full}")
@@ -218,7 +221,9 @@ def create_generic(**kwargs):
 
 
 
-    oomp.add_parts(parts, **kwargs)
+    oomp.add_parts(parts, wait_for_completion=True)
+    for part in parts:
+        update_labels(part["directory"])
 
     #dd file copy
     for part in parts:
@@ -231,17 +236,29 @@ def create_generic(**kwargs):
                     file_destination = f'{directory}\\{file_copy["file_destination"]}'
                     import shutil
                     print(f"      copying {file_source} to {file_destination}")
-                    try:
-                        shutil.copyfile(file_source, file_destination)
-                    except Exception as e:
-                        print(f"      error copying file: {e}") 
+                    shutil.copyfile(file_source, file_destination)
 
-    import time
-    time.sleep(2)
 
+def update_labels(directory):
+    from pathlib import Path
+    import yaml
+    from oomp_labels import printed_codes, alpha_codes
+    from jinja2 import Template
+    folder = Path(directory)
+    path = folder / "working.yaml"
+    part = yaml.safe_load(path.read_bytes())
+    alpha, phrase = printed_codes(part)
+    url = f"https://github.com/oomlout/oomlout_oobb_part_plate_90_degree_version_5/tree/main/parts/{folder.name}"
+    part.update(md5_6_alpha=alpha, md5_6_alpha_upper=alpha.upper(),
+                md5_6_alpha_legacy=alpha_codes(part["md5"])[0],
+                bip_39_4_word_underscore=phrase, bip_39_4_word_space=phrase.replace("_", " "),
+                link_github=url, link_main=url, link_redirect=url)
+    part.update(project_name="oomlout_oobb_part_plate_90_degree_version_5", oobb_name=part["oobb_details"]["oobb_name"])
+    path.write_text(yaml.safe_dump(part, allow_unicode=True, indent=4), encoding="utf-8")
+    template = Path("source_file/template_jinja/template_jinja_label_oomlout_76_2_mm_50_8_mm/working.svg.j2")
+    label = Template(template.read_text(encoding="utf-8")).render(p=part)
+    (folder/"label_oomp.svg").write_text(label, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    # run the function
-    load_parts()    
-    
+    main()

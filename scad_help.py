@@ -265,10 +265,10 @@ def make_scad_generic(part):
         part_new = copy.deepcopy(part)
         kwargs_new = part_new.get("kwargs", {})
         kwargs_new.pop("save_type","")
+        kwargs_new.pop("filter", None)
         part_new["kwargs"] = kwargs_new
         import os
-        cwd = os.getcwd()
-        part_new["project_name"] = cwd
+        part_new["project_name"] = "oomlout_oobb_part_plate_90_degree_version_5"
         part_new["id_oobb"] = thing["id"]
         #part_new["thing"] = thing
         part_new.pop("thing", "")
@@ -280,10 +280,10 @@ def make_scad_generic(part):
         part_new = copy.deepcopy(part)
         kwargs_new = part_new.get("kwargs", {})
         kwargs_new.pop("save_type","")
+        kwargs_new.pop("filter", None)
         part_new["kwargs"] = kwargs_new
         import os
-        cwd = os.getcwd()
-        part_new["project_name"] = cwd
+        part_new["project_name"] = "oomlout_oobb_part_plate_90_degree_version_5"
         part_new["id_oobb"] = thing["id"]
         part_new["thing"] = thing
         yaml.dump(part_new, file)
@@ -294,4 +294,3 @@ def make_scad_generic(part):
 def generate_navigation(folder="parts", sort=None, **kwargs):
     from working_navigation import generate_navigation as generate
     return generate(folder=folder, sort=sort)
-

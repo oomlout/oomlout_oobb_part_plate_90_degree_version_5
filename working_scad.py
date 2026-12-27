@@ -194,6 +194,7 @@ def get_plate_90_degree(thing, **kwargs):
     depth = kwargs.get("depth", kwargs.get("thickness", 14))
     pos = kwargs.get("pos", [0, 0, 0])
 
+    radius = kwargs.get('corner_radius', PLATE_90_DEGREE_CORNER_RADIUS)
     length_mm = length * 15 - 1
     width_mm = width * 15 - 1
 
@@ -206,7 +207,7 @@ def get_plate_90_degree(thing, **kwargs):
         shape="rounded_rectangle",
         size=[length_mm, width_mm, depth],
         pos=beam_pos,
-        radius=PLATE_90_DEGREE_CORNER_RADIUS,
+        radius=radius,
     )
 
     # The alternating vertical and horizontal hole pairs.

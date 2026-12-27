@@ -1,9 +1,10 @@
 {
   "title": "OOBB 90-degree plates",
-  "summary": "Parametric OOBB right-angle plates for perpendicular mounting.",
+  "summary": "Join two plates at a right angle using one straight OOBB beam. The 14 mm square section has alternating holes through its top and side faces.",
   "parts": "Choose the required width, height and depth. Application-specific mounting hardware is not included.",
-  "assembly": "Prepare the print-adjusted mesh in your slicer and check the perpendicular mounting faces against your assembly.",
+  "assembly": "Select a beam with the required attachment points on both faces. Print one beam flat, then check the mating plates and fastener clearance before tightening. Hardware depends on the plates you use.",
   "modes": [
     "3dpr"
-  ]
+  ],
+  "example_id": "oobb_part_plate_90_degree_1_width_5_height_14_mm_depth"
 }

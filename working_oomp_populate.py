@@ -1,6 +1,4 @@
 
-import copy
-
 from oomp_populate_helper import build_oomp_id, write_extras
 
 
@@ -38,33 +36,11 @@ def apply_plate_details(option):
 
 
 def main(**kwargs):
-    options = []
-
-    # 90 degree plate beams: a one-unit wide (14 mm) square-profile beam,
-    # 14 mm deep, running three to fifteen OOBB units long.  Hole pairs
-    # alternate down the beam -- vertical m6 + vertical m3, then
-    # horizontal m6 + horizontal m3 -- so half the holes pass through the
-    # top face and half through the side faces, letting standard OOBB
-    # plates bolt on at 90 degrees to each other.
-    for length in range(3, 16):
-        options.append(
-            {
-                "width": 1,
-                "height": length,
-                "thickness": 14,
-                "part_name": "plate_90_degree",
-            }
-        )
-
-    for option in options:
-        apply_plate_details(option)
-
-    extras = [copy.deepcopy(option) for option in options]
-
+    from working_populate import definitions
     import working_oomp_populate_extra_detail
-
-    working_oomp_populate_extra_detail.main(extras=extras)
-    write_extras(extras)
+    options = definitions(**kwargs)
+    working_oomp_populate_extra_detail.main(extras=options)
+    write_extras(options)
 
 
 if __name__ == "__main__":
