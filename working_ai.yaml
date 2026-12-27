@@ -10,8 +10,8 @@ project:
     alt: a right-angle locating rail
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: OOMP M6 hex bolts hold the beam down. The open row on the side faces the builder and the timber represents
-      the upright.
+    caption: A 90° beam joins the black 5 × 7 base to a yellow 3 × 7 upright. Three vertical M6 bolts alternate
+      with two horizontal bolts so their paths stay clear.
   check: Allow room behind the beam for the mating part and check the path of each cross fixing.
   links:
     - label: Example design
@@ -25,7 +25,7 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
-    - label: OOMP hardware sources
+    - label: Scene models and hardware
       path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 

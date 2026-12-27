@@ -8,11 +8,11 @@ Locate an upright against a beam with holes on two perpendicular faces. Pick the
 
 [![a right-angle locating rail](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*OOMP M6 hex bolts hold the beam down. The open row on the side faces the builder and the timber represents the upright.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*A 90° beam joins the black 5 × 7 base to a yellow 3 × 7 upright. Three vertical M6 bolts alternate with two horizontal bolts so their paths stay clear.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
 **Before you print** — Allow room behind the beam for the mating part and check the path of each cross fixing.
 
-[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Scene models and hardware](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
 <!-- workshop:end -->
 
 [Choose a design](#choose-a-design) · [Size chart (CSV)](sizes.csv) · [Regeneration notes](README_AI.md)
