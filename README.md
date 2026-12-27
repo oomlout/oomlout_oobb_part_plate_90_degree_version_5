@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB 90-degree plates
 
+<!-- workshop:start -->
+Locate an upright against a beam with holes on two perpendicular faces. Pick the length by counting fixing positions.
+
+[Example design](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/) · [Print project](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/working.3mf) · [Print layout](parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/3dpr.stl) · [Browse sizes](navigation_oobb/)
+
+[![a right-angle locating rail](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*OOMP M6 hex bolts hold the beam down. The open row on the side faces the builder and the timber represents the upright.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Allow room behind the beam for the mating part and check the path of each cross fixing.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 [Choose a design](#choose-a-design) · [Size chart (CSV)](sizes.csv) · [Regeneration notes](README_AI.md)
 
 Join two plates at a right angle using one straight OOBB beam. The 14 mm square section has alternating holes through its top and side faces.

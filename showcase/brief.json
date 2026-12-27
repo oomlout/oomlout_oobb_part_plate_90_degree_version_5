@@ -1,0 +1,49 @@
+{
+  "home": "README.md",
+  "id": "oobb_part_plate_90_degree_1_width_5_height_14_mm_depth",
+  "example": "a right-angle locating rail",
+  "purpose": "Locate an upright against a beam with holes on two perpendicular faces. Pick the length by counting fixing positions.",
+  "caption": "OOMP M6 hex bolts hold the beam down. The open row on the side faces the builder and the timber represents the upright.",
+  "check": "Allow room behind the beam for the mating part and check the path of each cross fixing.",
+  "verify": "Inspect the top and side hole maps. A bolt through one face can obstruct a crossing bolt.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_plate_90_degree_1_width_5_height_14_mm_depth/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

@@ -6,3 +6,5 @@ def main(**kwargs):
                  populate=kwargs.get("run_oomp_populate", True), slice_profiles=kwargs.get("slice_profiles", False))
 if __name__ == "__main__":
     cli()
+    import working_showcase
+    working_showcase.main(render=True)
